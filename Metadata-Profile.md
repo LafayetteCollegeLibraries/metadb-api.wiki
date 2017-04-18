@@ -1,5 +1,3 @@
-# MetaDB Metadata Profiles
-
 | MetaDB Field        | RDF Predicate URI           | RDF Schema Label | Comments |
 | ------------- |:-------------:| -----:|-----:|
 | contributor | http://purl.org/dc/terms/contributor      | Contributor | |
