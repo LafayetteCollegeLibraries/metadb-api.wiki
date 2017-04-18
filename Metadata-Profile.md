@@ -41,18 +41,10 @@
 | date.work.date.discovery.display  | http://purl.org/dc/terms/date | Date | |
 | date.work.date.discovery.earliestDate  | http://purl.org/dc/terms/date | Date | |
 | date.work.date.discovery.latestDate  | http://purl.org/dc/terms/date | Date | |
-| description.citation | http://authority.lafayette.edu/ns/metadb/descriptionCitation | Description.Citation | To be deprecated |
-| description.critical | http://authority.lafayette.edu/ns/metadb/descriptionCritical | Description.Critical | To be deprecated |
 | description.ethnicity | http://authority.lafayette.edu/ns/metadb/descriptionEthnicity | Description.Ethnicity | To be deprecated |
 | description.indicia | http://authority.lafayette.edu/ns/metadb/descriptionIndicia | Description.Indicia | To be deprecated |
 | description.inscription.english | http://authority.lafayette.edu/ns/metadb/descriptionInscription | Description.Inscription | To be deprecated |
 | description.inscription.japanese | http://authority.lafayette.edu/ns/metadb/descriptionInscription | Description.Inscription | To be deprecated |
-| description.text.english | http://purl.org/dc/terms/description | Description | |
-| description.text.japanese | http://purl.org/dc/terms/description | Description | |
-| description.condition | http://authority.lafayette.edu/ns/metadb/descriptionCondition | Description.Condition | To be deprecated |
-| description.note | http://authority.lafayette.edu/ns/metadb/descriptionNote | Description.Note | To be deprecated |
-| description.provenance | http://purl.org/dc/terms/provenance | Provenance | |
-| description.series | http://purl.org/dc/terms/source | Source (To be finalized) | |
 | description | http://purl.org/dc/terms/description | Description | |
 | description.annotation | http://purl.org/dc/terms/description | Description | Under review |
 | description.Artifact | http://purl.org/dc/terms/description | Description | Under review |
@@ -63,8 +55,10 @@
 | description.catalogingNotes | http://purl.org/dc/terms/description | Description | Under review |
 | description.Category | http://purl.org/dc/terms/description | Description | Under review |
 | description.cause.death | http://purl.org/dc/terms/description | Description | Under review |
+| description.citation | http://authority.lafayette.edu/ns/metadb/descriptionCitation | Description.Citation | To be deprecated |
 | description.condition | http://purl.org/dc/terms/description | Description | Under review |
 | description.course.number | http://purl.org/dc/terms/description | Description | Under review |
+| description.critical | http://authority.lafayette.edu/ns/metadb/descriptionCritical | Description.Critical | To be deprecated |
 | description.Culture_of_Artifact_&_Artist | http://purl.org/dc/terms/description | Description | Under review |
 | description.Date_Created | http://purl.org/dc/terms/description | Description | Under review |
 | description.Date_Modified | http://purl.org/dc/terms/description | Description | Under review |
@@ -91,10 +85,10 @@
 | description.reviewStatus | Under review | Under review | Under review |
 | description.series | Under review | Under review | Under review |
 | description.size | Under review | Under review | Under review |
-| description.text.english | Under review | Under review | Under review |
-| description.text.french | Under review | Under review | Under review |
-| description.text.german | Under review | Under review | Under review |
-| description.text.japanese | Under review | Under review | Under review |
+| description.text.english | http://purl.org/dc/terms/description | Description | Field name refers to the language encoding of the value |
+| description.text.french | http://purl.org/dc/terms/description | Description | Field name refers to the language encoding of the value |
+| description.text.german | http://purl.org/dc/terms/description | Description | Field name refers to the language encoding of the value |
+| description.text.japanese | http://purl.org/dc/terms/description | Description | Field name refers to the language encoding of the value |
 | description.unfieldedData | Under review | Under review | Under review |
 | description.UserName_Created | Under review | Under review | Under review |
 | description.UserName_Modified | Under review | Under review | Under review |
